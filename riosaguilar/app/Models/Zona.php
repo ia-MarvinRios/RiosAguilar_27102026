@@ -13,4 +13,6 @@ class Zona extends Model
     protected $primary_key = 'id_zona';
     public $incrementing = true;
     public $timestamps = false;
+
+    
 }
