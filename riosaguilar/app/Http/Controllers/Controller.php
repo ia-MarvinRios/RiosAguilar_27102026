@@ -6,8 +6,11 @@ namespace App\Http\Controllers;
 /**
  * @OA\Info(
  *     version="1.0.0",
- *     title="Documentación de Api",
- *     description="API desarrollada para la Universidad Francisco Gavidia",
+ *     title="Documentación de Api de Marvin Raydel Rios Aguilar",
+ *     description="API desarrollada por Marvin Raydel Rios Aguilar, para la Universidad Francisco Gavidia",
+ *     @OA\Contact(
+ *          email="ia.marvinrios@ufg.edu.sv"
+ *      ),
  *     @OA\License(
  *          name="Apache 2.0",
  *          url="http://www.apache.org/licenses/LICENSE-2.0.html"
